@@ -1,3 +1,5 @@
+Ensure the Database is setup and running before starting the bot
+
 Run BuildWindows.bat if you are on windows to generate a standalone .exe in the release folder, then run that.
 Or you can open the Solution in visual studio and start debugging (F5 or click the start button)
 <p align="center">
