@@ -5,6 +5,9 @@ After downloading, extract the folder and run "run.ps1"
    <img src="http://discord.passivenation.com/2018-06-01_09-20-07.png" width="1024" />
 </p>
 
+If you are prompted in powershell to accept some things, I would advise just type "A" to accept all.
+A web browser will open prompting you to accept the EULA
+
 Accept the EULA Agreement
 <p align="center">
    <img src="http://discord.passivenation.com/2018-06-01_09-23-42.png" width="1024" />
