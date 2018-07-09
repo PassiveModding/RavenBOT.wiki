@@ -24,4 +24,4 @@ Keep your default settings (unless you would like to use a custom IP or Port, wh
 </p>
 
 And finally select restart server!
-You can now set up the bot itself: https://github.com/PassiveModding/RavenBOT/wiki/Database-Setup
+You can now set up the bot itself: https://github.com/PassiveModding/RavenBOT/wiki/Bot-Initial-Setup
